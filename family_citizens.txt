@@ -1,0 +1,5 @@
+John Doe,34,Awutu Senya West,4
+Mary Smith,29,Accra Central,2
+Kwame Agyemang,50,Awutu Senya West,6
+Amina Osman,40,Kumasi Metropolis,3
+Peter Mensah,28,Tema,1

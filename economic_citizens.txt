@@ -1,0 +1,5 @@
+Nana Kofi,45,Accra,150000.00
+Ama Serwaa,31,Kumasi,80000.00
+Kojo Antwi,52,Tema,250000.50
+Esi Adom,38,Cape Coast,120000.00
+Yaw Boateng,29,Awutu Senya West,45000.00
